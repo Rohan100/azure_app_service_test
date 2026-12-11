@@ -65,6 +65,18 @@ curl http://localhost:3000/greet2
 { "message": "Hello from greet 2!" }
 ```
 
+### `GET /greet3`
+
+Returns a greeting from the third greet endpoint.
+
+```bash
+curl http://localhost:3000/greet3
+```
+
+```json
+{ "message": "Hello from greet 3!" }
+```
+
 ### `GET /secret`
 
 Checks whether the `secret` environment variable is configured and returns only a boolean. It deliberately does not send the secret value to the caller, because an unauthenticated HTTP endpoint would expose it to anyone who can reach the app.

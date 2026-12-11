@@ -35,6 +35,10 @@ app.get('/greet2', (req, res) => {
   res.json({ message: 'Hello from greet 2!' });
 });
 
+app.get('/greet3', (req, res) => {
+  res.json({ message: 'Hello from greet 3!' });
+});
+
 // Check Azure/local secret configuration without exposing the secret over HTTP.
 app.get('/secret', (req, res) => {
   res.json({ secretConfigured: Boolean(process.env.secret) });
