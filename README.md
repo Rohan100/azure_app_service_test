@@ -77,6 +77,23 @@ curl http://localhost:3000/greet3
 { "message": "Hello from greet 3!" }
 ```
 
+### `GET /firewall_testing`
+
+Returns dummy JSON data for firewall testing.
+
+```bash
+curl http://localhost:3000/firewall_testing
+```
+
+```json
+{
+  "id": "fw-test-001",
+  "name": "Firewall test response",
+  "status": "success",
+  "message": "Dummy JSON data from firewall_testing API."
+}
+```
+
 ### `GET /secret`
 
 Checks whether the `secret` environment variable is configured and returns only a boolean. It deliberately does not send the secret value to the caller, because an unauthenticated HTTP endpoint would expose it to anyone who can reach the app.
